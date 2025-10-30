@@ -1,66 +1,34 @@
 [
   {
-    "id": "1761559096398",
-    "userId": "meduzadmin82",
-    "username": "Meduzadmin82/",
+    "id": "1761823607988",
+    "userId": "1761823578095",
+    "username": "Pierre1",
     "action": "start_day",
-    "timestamp": "2025-10-27T09:58:16.398Z",
-    "date": "2025-10-27"
+    "timestamp": "2025-10-30T11:26:47.988Z",
+    "date": "2025-10-30"
   },
   {
-    "id": "1761560167858",
-    "userId": "meduzadmin82",
-    "username": "Meduzadmin82/",
+    "id": "1761823803426",
+    "userId": "1761823578095",
+    "username": "Pierre1",
     "action": "start_break",
-    "timestamp": "2025-10-27T10:16:07.858Z",
-    "date": "2025-10-27"
+    "timestamp": "2025-10-30T11:30:03.426Z",
+    "date": "2025-10-30"
   },
   {
-    "id": "1761560706212",
-    "userId": "meduzadmin82",
-    "username": "Meduzadmin82/",
+    "id": "1761823941690",
+    "userId": "1761823578095",
+    "username": "Pierre1",
     "action": "end_break",
-    "timestamp": "2025-10-27T10:25:06.212Z",
-    "date": "2025-10-27"
+    "timestamp": "2025-10-30T11:32:21.690Z",
+    "date": "2025-10-30"
   },
   {
-    "id": "1761560826949",
-    "userId": "meduzadmin82",
-    "username": "Meduzadmin82/",
+    "id": "1761824089596",
+    "userId": "1761823578095",
+    "username": "Pierre1",
     "action": "end_day",
-    "timestamp": "2025-10-27T10:27:06.949Z",
-    "date": "2025-10-27"
-  },
-  {
-    "id": "1761560896085",
-    "userId": "1761558693874",
-    "username": "Pierre",
-    "action": "start_day",
-    "timestamp": "2025-10-27T10:28:16.085Z",
-    "date": "2025-10-27"
-  },
-  {
-    "id": "1761560902296",
-    "userId": "1761558693874",
-    "username": "Pierre",
-    "action": "start_break",
-    "timestamp": "2025-10-27T10:28:22.296Z",
-    "date": "2025-10-27"
-  },
-  {
-    "id": "1761560906483",
-    "userId": "1761558693874",
-    "username": "Pierre",
-    "action": "end_break",
-    "timestamp": "2025-10-27T10:28:26.483Z",
-    "date": "2025-10-27"
-  },
-  {
-    "id": "1761560910412",
-    "userId": "1761558693874",
-    "username": "Pierre",
-    "action": "end_day",
-    "timestamp": "2025-10-27T10:28:30.412Z",
-    "date": "2025-10-27"
+    "timestamp": "2025-10-30T11:34:49.596Z",
+    "date": "2025-10-30"
   }
 ]

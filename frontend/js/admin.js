@@ -153,7 +153,7 @@ class AdminApp {
 
             if (response.ok) {
                 this.showResult('emailResult', 'success', 
-                    `✅ Email de test envoyé avec succès !<br>Message ID: ${data.messageId}`);
+                    `✅ Email de test envoyé avec succès !<br>Message ID: ${data.data && data.data.messageId ? data.data.messageId : 'inconnu'}`);
             } else {
                 this.showResult('emailResult', 'error', 
                     `❌ Erreur: ${data.message || 'Erreur inconnue'}`);
@@ -183,7 +183,7 @@ class AdminApp {
 
             if (response.ok) {
                 this.showResult('emailResult', 'success', 
-                    `✅ Résumé quotidien envoyé avec succès !<br>Message ID: ${data.messageId}`);
+                    `✅ Résumé quotidien envoyé avec succès !<br>Message ID: ${data.data && data.data.messageId ? data.data.messageId : 'inconnu'}`);
             } else {
                 this.showResult('emailResult', 'error', 
                     `❌ Erreur: ${data.message || 'Erreur inconnue'}`);
@@ -212,7 +212,7 @@ class AdminApp {
 
             if (response.ok) {
                 this.showResult('emailResult', 'success', 
-                    `✅ Résumé mensuel envoyé avec succès !<br>Message ID: ${data.messageId}`);
+                    `✅ Résumé mensuel envoyé avec succès !<br>Message ID: ${data.data && data.data.messageId ? data.data.messageId : 'inconnu'}`);
             } else {
                 this.showResult('emailResult', 'error', 
                     `❌ Erreur: ${data.message || 'Erreur inconnue'}`);
